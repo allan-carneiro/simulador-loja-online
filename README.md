@@ -2,9 +2,9 @@
 
 ![Preview do projeto](preview.gif)
 
-Projeto simples de **simulador de loja online com carrinho de compras**, desenvolvido com **HTML, CSS e JavaScript puro**.
+Projeto front-end que simula uma loja online com carrinho de compras, desenvolvido com **HTML, CSS e JavaScript puro**.
 
-Este projeto foi criado com o objetivo de **praticar lógica de programação, manipulação do DOM e eventos em JavaScript**, simulando uma experiência básica de e-commerce.
+O foco do projeto é a prática de **lógica de programação**, **manipulação do DOM** e **eventos em JavaScript**, simulando uma experiência básica de e-commerce no front-end.
 
 ---
 
@@ -14,27 +14,37 @@ Este projeto foi criado com o objetivo de **praticar lógica de programação, m
 - Adição de produtos ao carrinho
 - Cálculo automático do valor total
 - Limpar carrinho
+- Interações dinâmicas com o usuário
 - Interface simples e funcional
 
 ---
 
-## 🧠 Tecnologias utilizadas
+## 🧠 Tecnologias Utilizadas
 
 - HTML5  
 - CSS3  
-- JavaScript (Vanilla JS)
+- JavaScript (Vanilla JS)  
+- Manipulação do DOM  
+- Eventos  
 
 ---
 
-## 🎯 Objetivo do projeto
+## 🎯 Objetivo do Projeto
 
-Este projeto faz parte do meu aprendizado em **desenvolvimento web front-end**, servindo como base para projetos mais avançados no futuro.
+Aplicar conceitos fundamentais de desenvolvimento front-end, reforçando lógica de programação, interatividade e organização de código.
+
+---
+
+## 🌐 Deploy
+
+🔗 Acesse o projeto em funcionamento:  
+https://allan-carneiro.github.io/simulador-loja-online/
 
 ---
 
 ## 👤 Autor
 
 **Allan Douglas**  
-Estudante e desenvolvedor em formação 🚀  
+Estudante de Análise e Desenvolvimento de Sistemas  
+Desenvolvedor Front-end em formação 🚀
 
-🌐 Veja o projeto funcionando: [Simulador de Loja Online](https://allan-carneiro.github.io/simulador-loja-online/)
